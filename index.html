@@ -1,0 +1,195 @@
+export default function KhalidPortfolio() {
+  const skills = [
+    "IT Support",
+    "Power BI",
+    "Hardware & Networking",
+    "Technical Troubleshooting",
+    "System Maintenance",
+    "Dashboard Reporting",
+  ];
+
+  const projects = [
+    {
+      title: "IT Operations Support",
+      desc: "Handled day-to-day technical support, device troubleshooting, software issues, and store-level system coordination.",
+    },
+    {
+      title: "Power BI Reporting",
+      desc: "Built clean dashboards for complaint tracking, maintenance reporting, and business performance visibility.",
+    },
+    {
+      title: "Hardware & Network Management",
+      desc: "Worked on laptop support, printer setup, internet issue coordination, and office IT infrastructure tasks.",
+    },
+  ];
+
+  return (
+    <div className="min-h-screen bg-slate-950 text-white overflow-hidden">
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(59,130,246,0.18),transparent_30%),radial-gradient(circle_at_bottom_left,rgba(168,85,247,0.16),transparent_28%)]" />
+
+      <main className="relative mx-auto max-w-6xl px-6 py-10 md:px-10 md:py-16">
+        <section className="grid items-center gap-10 lg:grid-cols-[1.2fr_0.8fr]">
+          <div>
+            <div className="inline-flex items-center rounded-full border border-white/15 bg-white/5 px-4 py-2 text-sm text-slate-200 backdrop-blur">
+              Khalid • IT Executive • Power BI Enthusiast
+            </div>
+
+            <h1 className="mt-6 text-4xl font-bold leading-tight md:text-6xl">
+              Hi, I’m <span className="text-sky-400">Khalid</span>
+              <br />
+              Building reliable IT support & smart reporting solutions.
+            </h1>
+
+            <p className="mt-6 max-w-2xl text-base leading-7 text-slate-300 md:text-lg">
+              I help businesses stay productive with strong IT support, system troubleshooting,
+              hardware management, and insightful Power BI dashboards. My focus is simple:
+              solve problems fast, keep operations smooth, and present data clearly.
+            </p>
+
+            <div className="mt-8 flex flex-wrap gap-4">
+              <a
+                href="#projects"
+                className="rounded-2xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-sky-500/30 transition hover:scale-[1.02] hover:bg-sky-400"
+              >
+                View Projects
+              </a>
+              <a
+                href="#contact"
+                className="rounded-2xl border border-white/15 bg-white/5 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/10"
+              >
+                Contact Me
+              </a>
+            </div>
+
+            <div className="mt-10 grid gap-4 sm:grid-cols-3">
+              <div className="rounded-3xl border border-white/10 bg-white/5 p-5 backdrop-blur">
+                <p className="text-3xl font-bold text-sky-400">3+</p>
+                <p className="mt-2 text-sm text-slate-300">Years of IT experience</p>
+              </div>
+              <div className="rounded-3xl border border-white/10 bg-white/5 p-5 backdrop-blur">
+                <p className="text-3xl font-bold text-violet-400">24/7</p>
+                <p className="mt-2 text-sm text-slate-300">Problem-solving mindset</p>
+              </div>
+              <div className="rounded-3xl border border-white/10 bg-white/5 p-5 backdrop-blur">
+                <p className="text-3xl font-bold text-emerald-400">Data</p>
+                <p className="mt-2 text-sm text-slate-300">Clear reports and dashboards</p>
+              </div>
+            </div>
+          </div>
+
+          <div className="relative">
+            <div className="rounded-[2rem] border border-white/10 bg-white/5 p-6 shadow-2xl backdrop-blur-xl">
+              <div className="rounded-[1.5rem] bg-gradient-to-br from-sky-500 via-blue-600 to-violet-600 p-[1px]">
+                <div className="rounded-[1.45rem] bg-slate-950 p-8">
+                  <div className="mx-auto flex h-28 w-28 items-center justify-center rounded-full bg-gradient-to-br from-sky-400 to-violet-500 text-4xl font-bold shadow-xl">
+                    K
+                  </div>
+                  <h2 className="mt-6 text-center text-2xl font-semibold">Khalid</h2>
+                  <p className="mt-2 text-center text-sm text-slate-400">
+                    IT Executive | Technical Support | Dashboard Creator
+                  </p>
+
+                  <div className="mt-8 space-y-3 text-sm text-slate-300">
+                    <div className="flex items-center justify-between rounded-2xl border border-white/10 bg-white/5 px-4 py-3">
+                      <span>Role</span>
+                      <span className="font-medium text-white">IT Executive</span>
+                    </div>
+                    <div className="flex items-center justify-between rounded-2xl border border-white/10 bg-white/5 px-4 py-3">
+                      <span>Focus</span>
+                      <span className="font-medium text-white">Support & BI</span>
+                    </div>
+                    <div className="flex items-center justify-between rounded-2xl border border-white/10 bg-white/5 px-4 py-3">
+                      <span>Style</span>
+                      <span className="font-medium text-white">Reliable & Professional</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="mt-20">
+          <div className="rounded-[2rem] border border-white/10 bg-white/5 p-8 backdrop-blur">
+            <p className="text-sm uppercase tracking-[0.25em] text-sky-400">About Me</p>
+            <h2 className="mt-3 text-3xl font-bold md:text-4xl">Professional profile</h2>
+            <p className="mt-5 max-w-4xl text-slate-300 leading-7">
+              I am a dedicated IT professional with hands-on experience in technical support,
+              hardware troubleshooting, networking assistance, and operational reporting. I enjoy
+              solving real business problems, supporting teams, and creating practical dashboards
+              that make daily work easier and more efficient.
+            </p>
+          </div>
+        </section>
+
+        <section className="mt-20">
+          <div className="flex items-end justify-between gap-4 flex-wrap">
+            <div>
+              <p className="text-sm uppercase tracking-[0.25em] text-violet-400">Core Skills</p>
+              <h2 className="mt-3 text-3xl font-bold md:text-4xl">What I do best</h2>
+            </div>
+          </div>
+
+          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {skills.map((skill) => (
+              <div
+                key={skill}
+                className="rounded-3xl border border-white/10 bg-white/5 p-5 text-slate-200 shadow-lg backdrop-blur transition hover:-translate-y-1 hover:bg-white/10"
+              >
+                <div className="flex items-center gap-3">
+                  <div className="h-3 w-3 rounded-full bg-sky-400" />
+                  <span className="font-medium">{skill}</span>
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <section id="projects" className="mt-20">
+          <p className="text-sm uppercase tracking-[0.25em] text-emerald-400">Projects</p>
+          <h2 className="mt-3 text-3xl font-bold md:text-4xl">Featured work</h2>
+
+          <div className="mt-8 grid gap-6 lg:grid-cols-3">
+            {projects.map((project) => (
+              <div
+                key={project.title}
+                className="rounded-[2rem] border border-white/10 bg-gradient-to-b from-white/8 to-white/5 p-6 shadow-xl backdrop-blur"
+              >
+                <div className="inline-flex rounded-full bg-white/10 px-3 py-1 text-xs text-slate-300">
+                  Portfolio Highlight
+                </div>
+                <h3 className="mt-5 text-xl font-semibold">{project.title}</h3>
+                <p className="mt-4 text-sm leading-7 text-slate-300">{project.desc}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <section id="contact" className="mt-20">
+          <div className="rounded-[2rem] border border-white/10 bg-gradient-to-r from-sky-500/15 via-violet-500/10 to-emerald-500/15 p-8 backdrop-blur">
+            <p className="text-sm uppercase tracking-[0.25em] text-sky-300">Contact</p>
+            <h2 className="mt-3 text-3xl font-bold md:text-4xl">Let’s work together</h2>
+            <p className="mt-4 max-w-2xl text-slate-300 leading-7">
+              Available for IT support roles, technical operations, reporting work, and business dashboard projects.
+            </p>
+
+            <div className="mt-8 flex flex-wrap gap-4">
+              <a
+                href="mailto:khalid@example.com"
+                className="rounded-2xl bg-white px-6 py-3 text-sm font-semibold text-slate-950 transition hover:scale-[1.02]"
+              >
+                khalid@example.com
+              </a>
+              <a
+                href="https://linkedin.com"
+                className="rounded-2xl border border-white/15 bg-white/5 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/10"
+              >
+                LinkedIn Profile
+              </a>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  );
+}
